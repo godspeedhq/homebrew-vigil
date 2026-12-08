@@ -5,8 +5,8 @@
 class Vigil < Formula
   desc "Job scheduler, supervisor and metrics forwarder in each OS's own shells"
   homepage "https://github.com/godspeedhq/vigil"
-  url "https://github.com/godspeedhq/vigil/releases/download/v1.5.16/vigil-1.5.16.tar.gz"
-  sha256 "1325c4c3389c51673940057ddbbd858ee292a311f5d669e25f260578f0aab98e"
+  url "https://github.com/godspeedhq/vigil/releases/download/v1.5.18/vigil-1.5.18.tar.gz"
+  sha256 "86dd0617c27259818afb1cc2daca297fada0a35026c4ece470d5ebdfd1d58dac"
   license "Apache-2.0"
 
   def install
@@ -59,7 +59,7 @@ class Vigil < Formula
   end
 
   test do
-    assert_match "Vigil 1.5.16", shell_output("#{bin}/vigil version")
+    assert_match "Vigil 1.5.18", shell_output("#{bin}/vigil version")
     assert_match "by Homebrew", shell_output("#{bin}/vigil about")
   end
 end
