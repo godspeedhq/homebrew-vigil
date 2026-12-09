@@ -3,10 +3,10 @@
 # tools/release/tap-bucket.sh, from a release's signed SHA256SUMS: change it
 # there, not in the tap.
 class Vigil < Formula
-  desc "Job scheduler, supervisor and metrics forwarder in each OS's own shells"
+  desc "Keeps watch over your scripts: schedules, supervises and records every run"
   homepage "https://github.com/godspeedhq/vigil"
-  url "https://github.com/godspeedhq/vigil/releases/download/v1.5.18/vigil-1.5.18.tar.gz"
-  sha256 "86dd0617c27259818afb1cc2daca297fada0a35026c4ece470d5ebdfd1d58dac"
+  url "https://github.com/godspeedhq/vigil/releases/download/v1.5.19/vigil-1.5.19.tar.gz"
+  sha256 "4bce94ec251495313ac90c0bddbc170df89cdea3010d7d47e02a1771b29a54ae"
   license "Apache-2.0"
 
   def install
@@ -59,7 +59,7 @@ class Vigil < Formula
   end
 
   test do
-    assert_match "Vigil 1.5.18", shell_output("#{bin}/vigil version")
+    assert_match "Vigil 1.5.19", shell_output("#{bin}/vigil version")
     assert_match "by Homebrew", shell_output("#{bin}/vigil about")
   end
 end
